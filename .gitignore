@@ -2,3 +2,17 @@
 *.bin
 *.onnx
 *.apk
+
+# —— 永久禁止入库（成人/敏感与私人内容）——
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+nsfw*
+*safetensors
+*擦边*
+*色情*
+*裸*
